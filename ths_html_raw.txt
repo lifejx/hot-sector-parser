@@ -1,0 +1,152 @@
+同花顺HTML原始内容
+================================================================================
+
+URL: https://q.10jqka.com.cn/gn/detail/code/308614/
+Status: 200
+Encoding: gbk
+
+================================================================================
+HTML Content:
+================================================================================
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="gbk">
+    <title>概念详情_同花顺行情中心_同花顺财经网</title>
+    <meta name="keywords" content="金融,金融网,金融服务,金融网站,金融信息,金融资讯,金融信息服务,投资,金融投资,投资理财,股票"/>
+    <meta name="description" content="核新同花顺网络信息股份有限公司（同花顺）成立于1995年，是一家专业的互联网金融数据服务商，为您全方位提供财经资讯及全球金融市场行情，覆盖股票、基金、期货、外汇、债券、银行、黄金等多种面向个人和企业的服务。"/>
+    <link rel="stylesheet" href="http://s.thsi.cn/js/webHQ/resources/m.min.css">
+     <script type="text/javascript" src="//s.thsi.cn/js/chameleon/chameleon.1.7.min.1781223.js"></script> <script type="text/javascript">
+    var targetProtocol = "https:";
+    if (window.location.protocol != targetProtocol)
+        window.location.href = 'https:' +
+        window.location.href.substring(window.location.protocol.length);
+    </script>
+
+
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?6dc19a3987135225beb977a0b9931a25";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+</script>
+
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?9d25c03aef06fec6abea265b79509ba4";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+</script>
+
+<script 
+    src="https://s.thsi.cn/cd/weblog/0.0.2/weblog.js"
+    id="weblog-script"
+    crossorigin="anonymous"
+></script>
+  
+  <script id="weblog-init">
+    (function() {
+      try {
+        if (window.weblog && window.weblog.setConfig) {
+          window.weblog.setConfig({
+            appKey: '2f33f4f729'
+          });
+        } 
+      } catch (e) {
+        console.warn('[Monitoring] weblog init errot:', e.message);
+      }
+    })();
+  </script>
+
+
+
+<script>
+(function() {
+      try {
+        if (window.weblog) {
+          window.weblog.report({
+            id: 'thsweb_msg_hqzx',
+            action: 'show',
+          });
+          
+          window.weblog.visibilityReport({
+            id: 'thsweb_msg_hqzx',
+            action: 'stay'
+          });
+          
+          console.log('[Weblog] report success');
+        } else {
+          console.warn('[Weblog] window.weblog undefined');
+        }
+      } catch (e) {
+        console.error('[Weblog] report error:', e);
+      }
+    })();
+</script>
+
+
+    <link rel="stylesheet" href="https://s.thsi.cn/cb?css/q/;reset.css;common_v1.css&20161130"/>
+        <link rel="stylesheet" href="https://s.thsi.cn/cb?css/q/;concept.css;/gn/common.css&20161130"/>
+                    <!-- 行情图 -->
+    <link rel="stylesheet" href="http://s.thsi.cn/css/q/gn/hq.css"/>
+    <script type="text/javascript" src="http://s.thsi.cn/cb?js/sogo/jquery-1.8.3.min.js;js/ta_callback.min.20150327.js;js/webHQ/resources/excanvas.min.js&"></script>
+    <script src="http://s.thsi.cn/js/q/newq/lastest1.2.7.7/wapa.min.js"></script>
+</head>
+<body>
+<div class="header fixed">
+
+    <div class="w1200">
+
+        <div class="hdlogo">
+
+            <a target="_blank" class="site-logo" href="//www.10jqka.com.cn"> <img src="/images/logo-ths.jpg" title="同花顺" alt="同花顺"></a>
+
+            <h1><a target="_blank" title="行情中心" class="sub-logo" href="//q.10jqka.com.cn">行情中心</a></h1>
+
+        </div>
+
+        <div class="nav">
+
+            <a href="//q.10jqka.com.cn/"  data-type="hssc" class="arr-trigger ">A股市场</a>
+            <a href="//q.10jqka.com.cn/hk/" >香港市场</a>
+            <a href="//q.10jqka.com.cn/usa/" >美国市场</a>
+			<a href="//q.10jqka.com.cn/eu/" >英国市场</a>
+            <!--<a href="//q.10jqka.com.cn/global/" >全球股市</a>-->
+            <a href="//q.10jqka.com.cn/gn/" data-type="bk" class="arr-trigger cur">板块</a>
+            <a href="//q.10jqka.com.cn/xsb/" target="_blank" >新三板</a>
+            <a href="//data.10jqka.com.cn" target="_blank" data-type="sjzx" class="arr-trigger">数据中心</a>
+
+        </div>
+
+        <div class="sub-nav" data-type="sjzx" style="display: none;">
+
+            <div class="triangle"></div>
+
+            <ul class="channel clearfix">
+
+                <li class="cur"><a href="//data.10jqka.com.cn/market/longhu/" target="_blank">龙虎榜</a></li>
+
+                <li><a href="//data.10jqka.com.cn/market/dzjy/" target="_blank">大宗交易</a></li>
+
+                <li><a href="//data.10jqka.com.cn/ipo/xgsgyzq/" target="_blank">新股申购</a></li>
+
+                <li><a href="//data.10jqka.com.cn/market/xsjj/" target="_blank">限售解禁</a></li>
+
+                <li><a href="//data.10jqka.com.cn/financial/yjyg/" target="_blank">财务分析</a></li>
+
+                <li><a href="//data.10jqka.com.cn/hgt/hgtb/" target="_blank">沪港通</a></li>
+
+                <li><a href="//data.10jqka.com.cn/funds/ggzjl/" target="_blank">资金流向</a></li>
+
+                <li><a href="//data.10jqka.com.cn/tradetips/mrtbts/" target="_blank">交易提示</a></li>
+
+                <li><a href="//data.10jqka.com.cn/rank/cxg/" target="_blank">技术选股</a></li>
+
+           
